@@ -1,0 +1,54 @@
+
+
+public class method {
+    public class methodraissa {
+    // Method menghitung luas persegi panjang
+    static double luas(double panjang, double lebar) {
+        return panjang * lebar;
+    }
+
+    // Method menghitung keliling persegi panjang
+    static double keliling(double panjang, double lebar) {
+        return 2 * (panjang + lebar);
+    }
+
+    // Method Celsius ke Fahrenheit
+    static double fahrenheit(double c) {
+        return (c * 9 / 5) + 32;
+    }
+
+    // Method Celsius ke Kelvin
+    static double kelvin(double c) {
+        return c + 273.15;
+    }
+
+    // Method Celsius ke Reamur
+    static double reamur(double c) {
+        return c * 4 / 5;
+    }
+
+    public static void main(String[] args) {
+
+        // Menghitung persegi panjang
+        double panjang = 10;
+        double lebar = 5;
+
+        System.out.println("=== PERSEGI PANJANG ===");
+        System.out.println("Panjang: " + panjang);
+        System.out.println("Lebar: " + lebar);
+        System.out.println("Luas: " + luas(panjang, lebar));
+        System.out.println("Keliling: " + keliling(panjang, lebar));
+
+        // Konversi suhu
+        double celcius = 25;
+
+        System.out.println("\n=== KONVERSI SUHU ===");
+        System.out.println("Celsius: " + celcius);
+        System.out.println("Fahrenheit: " + fahrenheit(celcius));
+        System.out.println("Kelvin: " + kelvin(celcius));
+        System.out.println("Reamur: " + reamur(celcius));
+    }
+}
+
+}
+# Tugas-Pertemuan-9
